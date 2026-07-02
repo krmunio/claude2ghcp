@@ -1,0 +1,16 @@
+# Anthropic proprietary skills: convert locally, never commit derivatives
+ghcp/skills/docx/
+ghcp/skills/pdf/
+ghcp/skills/pptx/
+ghcp/skills/xlsx/
+claudecode/skills/docx/
+claudecode/skills/pdf/
+claudecode/skills/pptx/
+claudecode/skills/xlsx/
+verify/docx/
+verify/pdf/
+verify/pptx/
+verify/xlsx/
+
+__pycache__/
+*.pyc
